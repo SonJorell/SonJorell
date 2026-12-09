@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF8F00&center=true&vCenter=true&width=750&lines=Estudiante+de+Ingenier%C3%ADa+en+Inform%C3%A1tica;Fullstack+Developer+Jr.;React+%7C+Vue+%7C+Node+%7C+FastAPI+%7C+Supabase;Machine+Learning+y+An%C3%A1lisis+de+Datos;IoT+con+ESP32+y+RFID" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF8F00&center=true&vCenter=true&width=750&lines=Ingenier%C3%ADa+en+Inform%C3%A1tica;Fullstack+Developer+Jr.;React+%7C+Vue+%7C+Node+%7C+FastAPI+%7C+Supabase;Machine+Learning+y+An%C3%A1lisis+de+Datos;IoT+con+ESP32+y+RFID" alt="Typing SVG"/>
 
 <a href="https://www.linkedin.com/in/jorellinostroza/"><img src="https://img.shields.io/badge/LinkedIn-Jorell%20Inostroza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:jorell.antonio.ia@gmail.com"><img src="https://img.shields.io/badge/Email-jorell.antonio.ia%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
